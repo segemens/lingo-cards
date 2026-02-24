@@ -4,7 +4,7 @@ This is my lingo cards website built with React.
 The purpose of this project is to help us memorize vocabulary in English.
 
 ## Live Demo
-🔗 https://segemens.github.io/my-portfolio
+🔗 https://segemens.github.io/lingo-cards
 
 ## Technologies
 - React
