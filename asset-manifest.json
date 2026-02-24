@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/lingo-cards/static/css/main.3b71cc2a.css",
+    "main.js": "/lingo-cards/static/js/main.9995bb04.js",
+    "static/js/453.26ba06cc.chunk.js": "/lingo-cards/static/js/453.26ba06cc.chunk.js",
+    "index.html": "/lingo-cards/index.html",
+    "main.3b71cc2a.css.map": "/lingo-cards/static/css/main.3b71cc2a.css.map",
+    "main.9995bb04.js.map": "/lingo-cards/static/js/main.9995bb04.js.map",
+    "453.26ba06cc.chunk.js.map": "/lingo-cards/static/js/453.26ba06cc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3b71cc2a.css",
+    "static/js/main.9995bb04.js"
+  ]
+}
