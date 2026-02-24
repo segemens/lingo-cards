@@ -1,4 +1,4 @@
-# My Portfolio
+# Lingo Cards
 
 This is my lingo cards website built with React.
 The purpose of this project is to help us memorize vocabulary in English.
